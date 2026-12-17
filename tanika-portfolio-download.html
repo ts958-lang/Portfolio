@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tanika Saravanan | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio and résumé site for Tanika Saravanan, a Cornell Industrial and Labor Relations student and Division I tennis player. The home page covers about me, tennis, work experience, education and skills. A separate Projects page shows each project as a tennis ball on a court you can serve; the projects are Sub-Receipt Forge (a bill-splitting web app that makes per-person PDF expense receipts), Stall (a simulated store for AI agents) and Pairs (a memory match game based on a CS 1110 course project). Dark green court look with yellow accents.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{--bg:#f6f7f3;--surface:#ffffff;--ink:#16231f;--muted:#53625c;--court:#1e3a34;--court-ink:#f6f7f3;--line:#d5dad3;--red:#b31b1b;--ball:#d7e84a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a17;--surface:#17251f;--ink:#eef2ec;--muted:#a3b2aa;--court:#0b1411;--court-ink:#eef2ec;--line:#2b3d36;--red:#e5655f}}
+:root[data-theme="dark"]{--bg:#101a17;--surface:#17251f;--ink:#eef2ec;--muted:#a3b2aa;--court:#0b1411;--court-ink:#eef2ec;--line:#2b3d36;--red:#e5655f}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Source Serif 4",Georgia,serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ball);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+/* hero */
+.hero{background:var(--court);color:var(--court-ink);position:relative;overflow:hidden;padding:4.5rem 0 5rem}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(3.2rem,12vw,8rem);font-weight:800;letter-spacing:-.03em}
+.hero h1 span{display:block}
+.hero p{max-width:34rem;font-size:1.25rem;margin:1.5rem 0 2rem}
+.ball{display:inline-block;width:.7em;height:.7em;border-radius:50%;background:var(--ball);margin-left:.15em;vertical-align:baseline}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{font:700 1rem "Bricolage Grotesque",Arial,sans-serif;padding:.8rem 1.4rem;border-radius:999px;text-decoration:none;border:2px solid var(--court-ink)}
+.btn.main{background:var(--ball);border-color:var(--ball);color:#16231f}
+.btn:hover{background:var(--court-ink);color:var(--court)}
+.btn.main:hover{background:#e6f26f;color:#16231f}
+.hero-grid{display:grid;gap:2rem;align-items:center}
+.portrait{width:9rem;height:9rem;border-radius:50%;object-fit:cover;object-position:center top;border:4px solid var(--ball);display:block}
+@media(min-width:48rem){.hero-grid{grid-template-columns:1fr auto}.portrait{width:17rem;height:17rem;order:2}}
+/* sections */
+section{padding:4rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-bottom:1.75rem;letter-spacing:-.02em}
+.about{display:grid;gap:2rem;grid-template-columns:1fr}
+.about p{max-width:38rem;margin:0 0 1rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2rem}
+.fact{background:var(--surface);padding:1.25rem}
+.fact b{display:block;font:800 2rem "Bricolage Grotesque",Arial,sans-serif;color:var(--red)}
+.fact span{color:var(--muted);font-size:.95rem}
+.role{display:grid;grid-template-columns:1fr;gap:.5rem;padding:1.75rem 0;border-top:1px solid var(--line)}
+.role:first-of-type{border-top:0;padding-top:0}
+.role h3{font-size:1.4rem;font-weight:700}
+.role .meta{color:var(--muted);font-size:.95rem;margin:0}
+.role ul{margin:.5rem 0 0;padding-left:1.1rem;max-width:42rem}
+.role li{margin-bottom:.35rem}
+@media(min-width:48rem){.role{grid-template-columns:14rem 1fr;gap:2rem}}
+.edu{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--red);padding:1.5rem}
+.card h3{font-size:1.35rem;margin-bottom:.25rem}
+.card p{margin:.25rem 0;color:var(--muted)}
+.card p.k{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
+.chips li{border:1.5px solid var(--ink);border-radius:999px;padding:.35rem .95rem;font:500 .95rem "Bricolage Grotesque",Arial,sans-serif}
+.contact{background:var(--court);color:var(--court-ink);border:0}
+.contact h2{margin-bottom:1rem}
+.contact a.mail{font:800 clamp(1.3rem,4vw,2.4rem) "Bricolage Grotesque",Arial,sans-serif;text-decoration-color:var(--ball);text-underline-offset:.3em;overflow-wrap:anywhere}
+footer{padding:1.5rem 0;color:var(--muted);font-size:.9rem}
+[hidden]{display:none!important}
+body::before{content:'';position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--court);z-index:30}
+.topnav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--court);color:var(--court-ink)}
+.topnav .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;align-items:center;padding-top:.7rem;padding-bottom:.7rem}
+.topnav b{font:800 1.1rem 'Bricolage Grotesque',Arial,sans-serif;margin-right:auto}
+.topnav a{font:500 .95rem 'Bricolage Grotesque',Arial,sans-serif;text-decoration:none;padding:.25rem 0;border-bottom:2px solid transparent}
+.topnav a:hover,.topnav a[aria-current]{border-color:var(--ball)}
+.lead{max-width:36rem;color:var(--muted);margin:0 0 1.5rem}
+.court{position:relative;aspect-ratio:800/440;background:#2b5547;border:6px solid var(--court);border-radius:6px;overflow:hidden}
+.court svg{position:absolute;inset:0;width:100%;height:100%}
+.pball{position:absolute;transform:translate(-50%,-50%);width:2.75rem;height:2.75rem;border-radius:50%;border:0;background:var(--ball);color:#16231f;font:800 1rem 'Bricolage Grotesque',Arial,sans-serif;cursor:pointer;box-shadow:0 3px 0 rgba(0,0,0,.35);transition:transform .15s}
+.pball:hover{transform:translate(-50%,-50%) scale(1.12)}
+.pball.on{outline:3px solid #fff;outline-offset:3px}
+.fly{position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;margin:-.6rem 0 0 -.6rem;border-radius:50%;background:var(--ball);display:none;pointer-events:none}
+.score{margin-top:1.25rem;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ball);padding:1.5rem;min-height:11rem}
+.score .game{color:var(--muted);font:500 .95rem 'Bricolage Grotesque',Arial,sans-serif;margin:0 0 .5rem}
+.score h3{font-size:1.6rem}
+.score p{margin:.5rem 0}
+.score .chips{margin-top:1rem}
+.score .lnk{display:inline-block;margin-top:1rem;border-color:var(--ink)}
+.serve{font:700 1rem 'Bricolage Grotesque',Arial,sans-serif;padding:.8rem 1.4rem;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;margin-top:1.25rem}
+.origin{margin-top:1rem;padding:1rem 1.25rem;border:1px dashed var(--muted);border-radius:6px}.origin h4{font:700 1rem 'Bricolage Grotesque',Arial,sans-serif;margin:0 0 .25rem}.origin p{margin:0;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Main"><div class="wrap"><b>Tanika Saravanan</b><a href="#" id="nav-home">Home</a><a href="#about">About me</a><a href="#projects" id="nav-projects">Projects</a><a href="#contact">Contact</a><a href="https://github.com/ts958-lang" target="_blank" rel="noopener">GitHub</a></div></nav>
+<div id="view-home">
+<header class="hero">
+  <svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#f6f7f3" stroke-width="3">
+    <rect x="120" y="40" width="560" height="420"/>
+    <line x1="120" y1="110" x2="680" y2="110"/>
+    <line x1="120" y1="390" x2="680" y2="390"/>
+    <line x1="400" y1="110" x2="400" y2="390"/>
+    <line x1="220" y1="40" x2="220" y2="460"/>
+    <line x1="580" y1="40" x2="580" y2="460"/>
+    <line x1="220" y1="250" x2="580" y2="250" stroke-dasharray="6 10"/>
+  </svg>
+  <div class="wrap hero-grid">
+    <img class="portrait" alt="Portrait of Tanika Saravanan" src="data:image/jpeg;base64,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">
+    <div class="hero-text">
+    <h1><span>Tanika</span><span>Saravanan<i class="ball"></i></span></h1>
+    <p>Division I tennis player and Industrial and Labor Relations student at Cornell University. Valedictorian, international competitor, and mentor to young players.</p>
+    <div class="btns">
+      <a class="btn main" href="#tennis">See my tennis record</a>
+      <a class="btn" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about"><div class="wrap">
+  <h2>About me</h2>
+  <div class="about">
+    <div>
+      <p>I'm a first-year at Cornell University studying Industrial and Labor Relations, and I play Division I tennis for the Big Red.</p>
+      <p>I am currently studying in the School of Industrial and Labor Relations (ILR), where I am developing a strong understanding of teamwork, human resources, and how people and organizations interact in the workplace. At the same time, I am challenging myself with rigorous coursework in computer science and mathematics, including linear algebra, allowing me to combine technical problem-solving skills with a deep understanding of workplace dynamics.</p>
+      <p>I also have a huge interest in finance and technology, and in how closely the two are connected. Technology keeps changing how financial markets and businesses work, and I want to understand both sides of that relationship.</p>
+      <p>I have competed in USTA tournaments for more than eight years and in international events from Honduras to India. Training every day while keeping up with demanding classes taught me discipline, time management, and how to stay steady under pressure.</p>
+      <p>I like working with people: leading teams, speaking in public, and mentoring younger students.</p>
+    </div>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>8+</b><span>years in USTA tournaments</span></div>
+    <div class="fact"><b>3x</b><span>region champion</span></div>
+    <div class="fact"><b>4.579</b><span>GPA, valedictorian</span></div>
+    <div class="fact"><b>34</b><span>ACT score</span></div>
+  </div>
+</div></section>
+
+<section id="tennis"><div class="wrap">
+  <h2>Tennis</h2>
+  <div class="role">
+    <div><h3>Division I Tennis</h3><p class="meta">Cornell University</p></div>
+    <div><ul><li>Competing at the NCAA Division I level while studying at Cornell.</li></ul></div>
+  </div>
+  <div class="role">
+    <div><h3>USTA and international player</h3><p class="meta">Competitive circuit</p></div>
+    <ul>
+      <li>Competed in United States Tennis Association (USTA) tournaments for over eight years.</li>
+      <li>Played international tournaments from Honduras to India and won multiple matches along the way.</li>
+      <li>Built skills in match strategy, footwork, mental toughness, and competitive play.</li>
+      <li>Balanced rigorous daily training with challenging academics.</li>
+      <li>Managed tournaments every week while keeping up with schoolwork.</li>
+      <li>Finished as a top 50 recruit in the nation for the class of 2030.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <div><h3>Varsity tennis</h3><p class="meta">North Gwinnett High School</p></div>
+    <ul>
+      <li>Reached the state finals as a freshman in the state's highest division, and the semifinals as a sophomore.</li>
+      <li>Won three region championships.</li>
+      <li>Worked with teammates to build team success and a positive team culture.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Work experience</h2>
+  <div class="role">
+    <div><h3>Technology Consulting Intern</h3><p class="meta">3nity LLC<br>May 2026 to July 2026</p></div>
+    <ul>
+      <li>Assisted clients with technology solutions by analyzing business needs and recommending software and process improvements.</li>
+      <li>Conducted research on emerging technologies and prepared reports to support consulting engagements.</li>
+      <li>Collaborated with cross-functional teams to identify operational challenges and develop data-driven recommendations.</li>
+      <li>Worked directly with consultants and stakeholders to understand how technology strategies align with organizational goals and workforce needs.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="edu">
+    <div class="card">
+      <h3>Cornell University</h3>
+      <p class="k">Industrial and Labor Relations</p>
+      <p>Ithaca, NY. Graduating May 2030</p>
+      <p>Division I tennis player</p>
+      <p>Coursework: CS 1110, Linear Algebra 2210</p>
+    </div>
+    <div class="card">
+      <h3>North Gwinnett High School</h3>
+      <p class="k">Valedictorian, 4.579 GPA, ACT 34</p>
+      <p>Sugar Hill, GA. August 2022 to May 2026</p>
+      <p>AP Calculus BC, AP Statistics, AP Computer Science, AP Economics, AP Physics 1 and 3, Georgia Tech CS</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="activities"><div class="wrap">
+  <h2>Activities</h2>
+  <div class="role">
+    <div><h3>DECA member</h3><p class="meta">Distributive Education Clubs of America</p></div>
+    <ul>
+      <li>Competed in business and marketing events.</li>
+      <li>Developed public speaking, presentation, problem-solving, and strategic thinking skills.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <div><h3>Varsity athlete</h3><p class="meta">Cornell University</p></div>
+    <ul>
+      <li>Division I varsity tennis player.</li>
+    </ul>
+  </div>
+  <div class="role">
+    <div><h3>Cornell Finance Club</h3><p class="meta">Cornell University</p></div>
+    <ul>
+      <li>Member of the Cornell Finance Club.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills and interests</h2>
+  <ul class="chips">
+    <li>Java and Python</li><li>Leadership</li><li>Teamwork</li><li>Time management</li><li>Communication</li><li>Public speaking</li><li>Problem solving</li><li>Organization</li><li>Community service</li><li>Health and wellness</li><li>Competitive tennis</li><li>Mentoring young students</li>
+  </ul>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>For internships, mentoring, or tennis, email or call me.</p>
+  <a class="mail" href="mailto:ts958@cornell.edu">ts958@cornell.edu</a>
+  <p style="margin-top:1rem"><a class="mail" href="tel:+14702669059">470-266-9059</a></p>
+  <p style="margin-top:1rem"><a class="mail" href="https://github.com/ts958-lang" target="_blank" rel="noopener">github.com/ts958-lang</a></p>
+</div></section>
+</main>
+</div>
+
+<div id="view-projects" hidden>
+<section class="arena"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="lead">Step onto the court. Tap a ball to serve up a project, or hit Serve to play through them in order.</p>
+  <div class="court" id="court">
+    <svg viewBox="0 0 800 440" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#f6f7f3" stroke-width="3">
+      <rect x="40" y="30" width="720" height="380"/>
+      <line x1="40" y1="70" x2="760" y2="70"/>
+      <line x1="40" y1="370" x2="760" y2="370"/>
+      <line x1="220" y1="70" x2="220" y2="370"/>
+      <line x1="580" y1="70" x2="580" y2="370"/>
+      <line x1="220" y1="220" x2="580" y2="220"/>
+      <line x1="400" y1="18" x2="400" y2="422" stroke-width="6" stroke-dasharray="4 6"/>
+    </svg>
+    <div class="fly" id="fly"></div>
+  </div>
+  <div class="score" id="score" aria-live="polite"><p class="game">Ready to play</p><p>Tap a ball on the court to see a project.</p></div>
+  <button type="button" class="serve" id="serve">Serve next project</button>
+</div></section>
+</div>
+<footer><div class="wrap">Tanika Saravanan, Cornell University, Ithaca, NY</div></footer>
+<script>
+(function(){
+var projects=[
+{title:'Sub-Receipt Forge',meta:'Completed personal project, August 2026 (live with beta users)',text:'A web app that turns one group restaurant receipt into separate, expense-ready PDF sub-receipts for each person. Items can be assigned or split, alcohol is flagged as non-reimbursable, and tax and tip are divided proportionally, with a check that everything adds up to the master total to the cent. It is live and being used by a small group of beta testers, and I’m still adding features to make it more appealing, like saved history, unequal splits, and expense-tool exports.',tags:['JavaScript','Vite','jsPDF','Vitest','Vercel','Gemini API'],link:'https://sub-receipt-forge.vercel.app'},
+{title:'Stall',meta:'Personal project, July 2026 (working simulation, built in Python)',text:'A simulated store where AI agents find tools, get a price quote, pay per call, and use the tool in one request, with no account, API key, or setup. Give the agent a task and a spending cap, and it searches a catalog of 12 mock tools, picks within budget, pays each quote from a $5 session wallet, and prints the result with a receipt for every paid call. The catalog, prices, and payments are mocked. A live version would put real tool servers behind the same flow: an HTTP 402 price quote, a signed micropayment (x402), then the response, with the catalog published over MCP. It runs from the command line or as a browser page. Next up: smarter tool ranking, per-agent spending policies, card-funded wallets, tool reliability scoring, and a way for providers to list their own tools.',tags:['Python','AI agents','HTTP 402 and x402','MCP'],link:''},
+{title:'Pairs',meta:'Personal project, December 2026 (built in Python, based on a CS 1110 course project)',text:'A memory match game played with glazed cobalt-and-white tiles. Flip two tiles at a time to find the pairs, on one of three board sizes, with a move counter, a timer, and best scores saved in the browser. It works with a keyboard and follows light mode, dark mode, and reduced motion settings.',note:'This game is based on a Python project I completed in CS 1110. I built this version in Python, and added three board sizes, saved best scores, keyboard support, and a custom tile design.',tags:['Python','Game logic','Accessibility'],link:'https://claude.ai/artifact/67qGzXyu7NP8XoWTE5SLr1'}
+];
+var slots=[[20,27],[27,73],[73,27],[80,73],[38,50],[62,50]];
+var home=document.getElementById('view-home'),proj=document.getElementById('view-projects'),navH=document.getElementById('nav-home'),navP=document.getElementById('nav-projects');
+var court=document.getElementById('court'),fly=document.getElementById('fly'),score=document.getElementById('score');
+var balls=[],cur=-1,anim=null;
+var still=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function show(i){var p=projects[i];score.textContent='';score.appendChild(el('p','game','Game '+(i+1)+' of '+projects.length));score.appendChild(el('h3','',p.title));score.appendChild(el('p','meta',p.meta));score.appendChild(el('p','',p.text));if(p.note){var o=el('div','origin');o.appendChild(el('h4','','Where it came from'));o.appendChild(el('p','',p.note));score.appendChild(o)}var u=el('ul','chips');p.tags.forEach(function(t){u.appendChild(el('li','',t))});score.appendChild(u);if(p.link){var a=el('a','btn lnk','View project');a.href=p.link;a.target='_blank';a.rel='noopener';score.appendChild(a)}}
+function pick(i){cur=i;balls.forEach(function(b,k){b.classList.toggle('on',k===i)});if(anim)anim.cancel();
+ if(still||!fly.animate){show(i);return}
+ var w=court.clientWidth,h=court.clientHeight,sx=w*.04,sy=h*.5,tx=w*slots[i][0]/100,ty=h*slots[i][1]/100;
+ fly.style.display='block';
+ anim=fly.animate([{transform:'translate('+sx+'px,'+sy+'px) scale(1)'},{transform:'translate('+(sx+tx)/2+'px,'+(Math.min(sy,ty)-h*.3)+'px) scale(1.6)',offset:.5},{transform:'translate('+tx+'px,'+ty+'px) scale(1)'}],{duration:700,easing:'ease-in-out'});
+ anim.onfinish=function(){fly.style.display='none';show(i)};}
+projects.slice(0,slots.length).forEach(function(p,i){var b=el('button','pball',String(i+1));b.type='button';b.style.left=slots[i][0]+'%';b.style.top=slots[i][1]+'%';b.setAttribute('aria-label','Project '+(i+1)+': '+p.title);b.addEventListener('click',function(){pick(i)});court.appendChild(b);balls.push(b)});
+document.getElementById('serve').addEventListener('click',function(){pick((cur+1)%balls.length)});
+function mark(a,on){if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+function route(){var h=location.hash.slice(1),onP=h==='projects';home.hidden=onP;proj.hidden=!onP;mark(navP,onP);mark(navH,!onP&&!h);
+ if(onP||!h){window.scrollTo(0,0)}else{var e=document.getElementById(h);if(e)e.scrollIntoView()}}
+window.addEventListener('hashchange',route);route();
+})();
+</script>
+</body>
+</html>
